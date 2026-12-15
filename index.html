@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2 class="logo">StudyFlow.</h2>
+
+            <nav>
+                <a href="#" class="active">🏠 Dashboard</a>
+                <a href="#">📝 My Tasks</a>
+               <a href="#subjectTracker">📚 Subjects</a>
+                <a href="#focusTimer">⏱️ Focus Timer</a>
+                <a href="#">📅 Calendar</a>
+                <a href="#">📊 Analytics</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Stay focused.</p>
+                <small>One task at a time!</small>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1>Welcome back, Student! 👋</h1>
+                    <p>Let's make today productive.</p>
+                </div>
+
+                <div class="profile">
+                    <span>🎓</span>
+                    <strong>My Profile</strong>
+                </div>
+            </header>
+            
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="card">
+                    <h3>Total Tasks</h3>
+                    <h2>12</h2>
+                    <p>Tasks planned</p>
+                </div>
+
+                <div class="card">
+                    <h3>Completed</h3>
+                    <h2>8</h2>
+                    <p>Great progress!</p>
+                </div>
+
+                <div class="card">
+                    <h3>Study Hours</h3>
+                    <h2>5.5 hrs</h2>
+                    <p>Today's learning</p>
+                </div>
+
+                <div class="card">
+                    <h3>Productivity</h3>
+                    <h2>75%</h2>
+                    <p>Keep going!</p>
+                </div>
+
+            </section>
+
+            <!-- Tasks and Progress -->
+            <section class="content-grid">
+
+                <div class="panel">
+                    <h2>Today's Tasks 📝</h2>
+
+<!-- Subject Tracker -->
+
+<section class="panel subject-section" id="subjectTracker">
+
+    <h2>My Subjects 📚</h2>
+
+    <form id="subjectForm" class="subject-form">
+
+        <input
+            type="text"
+            id="subjectName"
+            placeholder="Enter subject name"
+            required
+        >
+
+        <input
+            type="number"
+            id="targetHours"
+            placeholder="Target hours"
+            min="1"
+            max="1000"
+            required
+        >
+
+        <button type="submit">Add Subject +</button>
+
+    </form>
+
+    <div id="subjectList" class="subject-list"></div>
+
+</section>
+
+
+<!-- Statistics -->
+<section class="stats">
+
+    <div class="card">
+        <h3>Total Tasks</h3>
+        <h2 id="totalTasks">0</h2>
+        <p>Tasks planned</p>
+    </div>
+
+    <div class="card">
+        <h3>Completed</h3>
+        <h2 id="completedTasks">0</h2>
+        <p>Great progress!</p>
+    </div>
+
+    <div class="card">
+        <h3>Study Hours</h3>
+        <h2>0 hrs</h2>
+        <p>Today's learning</p>
+    </div>
+
+    <div class="card">
+        <h3>Productivity</h3>
+        <h2 id="productivity">0%</h2>
+        <p>Keep going!</p>
+    </div>
+
+</section>
+
+<!-- Tasks and Progress -->
+<section class="content-grid">
+
+    <div class="panel">
+        <h2>Today's Tasks 📝</h2>
+
+        <form id="taskForm" class="task-form">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+                required
+            >
+            <button type="submit">Add Task +</button>
+        </form>
+
+        <div id="taskList"></div>
+    </div>
+
+    <div class="panel">
+        <h2>Weekly Study Progress 📊</h2>
+
+        <div class="progress-item">
+            <p>Monday</p>
+            <div class="progress-bar">
+                <div style="width:80%"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <p>Tuesday</p>
+            <div class="progress-bar">
+                <div style="width:60%"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <p>Wednesday</p>
+            <div class="progress-bar">
+                <div style="width:90%"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <p>Thursday</p>
+            <div class="progress-bar">
+                <div style="width:50%"></div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+                    <div class="task">
+                        <span>Complete Data Structures</span>
+                        <span class="done">Completed</span>
+                    </div>
+
+                    <div class="task">
+                        <span>Practice Java Programs</span>
+                        <span class="pending">Pending</span>
+                    </div>
+
+                    <div class="task">
+                        <span>Study Operating Systems</span>
+                        <span class="pending">Pending</span>
+                    </div>
+
+                    <div class="task">
+                        <span>Practice Aptitude</span>
+                        <span class="pending">Pending</span>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h2>Weekly Study Progress 📊</h2>
+
+                    <div class="progress-item">
+                        <p>Monday</p>
+                        <div class="progress-bar">
+                            <div style="width:80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <p>Tuesday</p>
+                        <div class="progress-bar">
+                            <div style="width:60%"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <p>Wednesday</p>
+                        <div class="progress-bar">
+                            <div style="width:90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <p>Thursday</p>
+                        <div class="progress-bar">
+                            <div style="width:50%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="panel deadlines">
+                <h2>Upcoming Deadlines 📅</h2>
+                <p>📌 DBMS Assignment</p>
+                <p>📌 Java Lab Record</p>
+                <p>📌 Mini Project Submission</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
